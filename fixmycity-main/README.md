@@ -1,17 +1,15 @@
-fixmycity 🌆 FlixMyCity - Civic Issue Reporting Platform
+fixmycity 🌆 FlixMyCity - Civic Pulse Reporting Platform
 
-FlixMyCity is a full-stack web platform built for the Samadhan Hackathon to help citizens report and track civic issues such as potholes, garbage accumulation, and broken infrastructure. The system connects users with authorities and allows faster resolution using real-time tracking and AI support.
+FlixMyCity is a web-dev platform built for the SIH Hackathon to help citizens report and track civic issues for Road Infrastructure  but also we have added some more issues (patholes, garbage accumulation, street light ). The system connects users with authorities and allows faster resolution using real-time tracking and AI support.
 
 Live demo: https://fix-my-city-ashy.vercel.app/
 
 🚀 Key Features
-📌 Easy issue reporting with descriptions and photos
-🌍 Auto-location tagging via browser
 ⏱️ Real-time issue status tracking
+🌍 Auto-location tagging via browser
 🔒 User authentication and admin portal
-🤖 AI-powered chatbot support
 📊 Dashboard for issue analysis and response tracking
-🛠️ Tech Stack
+📌 Easy issue reporting with descriptions and photos
 🎨 Frontend
 React.js
 HTML5 + CSS3
@@ -26,26 +24,24 @@ bcrypt.js
 jsonwebtoken
 cors
 🧠 AI Integration
-OpenAI API or Dialogflow based chatbot integration
 Trained to assist users in reporting issues, getting updates, and answering FAQs
-🧑‍💻 Folder Structure
-flixmycity/ │ ├── backend/ │ ├── models/ │ ├── routes/ │ ├── server.js │ └── .env │ ├── frontend/ │ ├── public/ │ ├── src/ │ └── package.json
+OpenAI API or Dialogflow based chatbot integration
 
-⚙️ Setup Instructions
+⚙️ Setup Backend
 🖧 Backend Setup
 Navigate to the backend directory:
 cd backend
 npm install
 Create a .env file:
 
-ini Copy Edit PORT=5000 MONGO_URI=mongodb://localhost:27017/flixmycity JWT_SECRET=your_jwt_secret Start the server:
+ini Copy Edit PORT=5000 MONGO_URI=mongodb://localhost:27017/flixmycity 
 
 bash Copy Edit node server.js Server will run on http://localhost:5000
 
-🖥️ Frontend Setup Navigate to the frontend directory:
+🖥️ Frontend Setup Navigate to directory:
 
 bash Copy Edit cd frontend npm install Start the frontend server:
 
-bash Copy Edit npm start App will open in browser at http://localhost:3000
+bash Copy Edit npm start and appp will open in browser at http://localhost:3000
 
-👨‍👩‍👧‍👦 Team Members & Their Contributions Name Role Responsibilities Shikha Gupta Team Leader & Backend Support Scheduled meetings, shared updates, helped in backend logic Shifa Praveen Frontend Developer Designed core UI pages and handled responsiveness Aman Kumar Frontend Support Assisted in frontend bug fixing, style improvements Vinayak Pandey Backend & AI Developer Developed APIs, MongoDB schema, and integrated AI chatbot
+Team Members & Their Contributions ,  Responsibilities Saloni Singh  Frontend Support Assisted and shared updates, Diksha Paswan help to  design  UI pages and Sony Kasaudhan help to make ppt and some part of  fronted , Ayush Verma  help to generate APIs for storing data and bug fixing. Pratik Shukla (Team Leader)  help in to make backend for the website (Backend Support) and arrange meetings.
