@@ -34,25 +34,7 @@ fixmycity
 - cors
 
 ### 🧠 AI Integration
-- *OpenAI API* or *Dialogflow* based chatbot integration
 - Trained to assist users in reporting issues, getting updates, and answering FAQs
-
----
-
-## 🧑‍💻 Folder Structure
-
-flixmycity/
-│
-├── backend/
-│ ├── models/
-│ ├── routes/
-│ ├── server.js
-│ └── .env
-│
-├── frontend/
-│ ├── public/
-│ ├── src/
-│ └── package.json
 
 
 ## ⚙️ Setup Instructions
@@ -95,9 +77,4 @@ Edit
 npm start
 App will open in browser at http://localhost:3000
 
-👨‍👩‍👧‍👦 Team Members & Their Contributions
-Name	Role	Responsibilities
-Shikha Gupta	Team Leader & Backend Support	Scheduled meetings, shared updates, helped in backend logic
-Shifa Praveen	Frontend Developer	Designed core UI pages and handled responsiveness
-Aman Kumar	Frontend Support	Assisted in frontend bug fixing, style improvements
-Vinayak Pandey	Backend & AI Developer	Developed APIs, MongoDB schema, and integrated AI chatbot
+Team Members & Their Contributions , Responsibilities Saloni Singh Frontend Support Assisted and shared updates, Diksha Paswan help to design UI pages and Sony Kasaudhan help to make ppt and some part of fronted , Ayush Verma help to generate APIs for storing data and bug fixing. Pratik Shukla (Team Leader) help in to make backend for the website (Backend Support) and arrange meetings.
